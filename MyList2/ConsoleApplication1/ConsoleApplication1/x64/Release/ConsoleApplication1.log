@@ -1,0 +1,17 @@
+﻿  MyList2.cpp
+C:\Users\Nitro\Desktop\MyList2\ConsoleApplication1\ConsoleApplication1\Test.h(71,21): warning C4018: <: несоответствие типов со знаком и без знака
+  (компиляция исходного файла "MyList2.cpp")
+  
+C:\Users\Nitro\Desktop\MyList2\ConsoleApplication1\ConsoleApplication1\Test.h(65,10): warning C4101: size: неиспользованная локальная переменная
+  (компиляция исходного файла "MyList2.cpp")
+  
+C:\Users\Nitro\Desktop\MyList2\ConsoleApplication1\ConsoleApplication1\Test.h(87,10): warning C4101: size: неиспользованная локальная переменная
+  (компиляция исходного файла "MyList2.cpp")
+  
+C:\Users\Nitro\Desktop\MyList2\ConsoleApplication1\ConsoleApplication1\MyList2.cpp(13,9): warning C4101: size: неиспользованная локальная переменная
+  Создание кода
+  2 of 65 functions ( 3.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  ConsoleApplication1.vcxproj -> C:\Users\Nitro\Desktop\MyList2\ConsoleApplication1\x64\Release\ConsoleApplication1.exe
